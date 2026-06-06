@@ -1,0 +1,176 @@
+/* ==========================================================================
+ GLOBALNE VARIJABLE I RESET
+ Promjenom --primary varijable mijenja se glavna boja cijelog weba.
+ ========================================================================== */
+
+ @import url("https://cdnjs.cloudflare.com/ajax/libs/fontawesome/6.7.2/css/all.min.css");
+ @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+ @import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Fascinate&family=Limelight&display=swap');
+
+ :root {
+    --primary: #A6716B; /* Glavna narančasta boja */
+    --primary-dark: #52303E; /* Tamnija verzija za hover efekte */
+    --dark: #1a1a2e; /* Boja naslova i tamnih elemenata */
+    --dark-footer: #333A5A; /* Pozadina footera */
+    --light-bg: #f8f9fa; /* Svijetla pozadina sekcija */
+    --text-main: #333333; /* Boja glavnog teksta */
+    --text-muted: #6c757d; /* Boja sekundarnog / sivog teksta */
+    --transition: all 0.3s ease; /* Animacija za hover efekte */
+   }
+
+   body {
+    font-family: 'Lato', sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+   }
+   h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fascinate', serif;
+   }
+
+   .navbar{
+        background-color: white;
+
+        padding: 0.8rem 0;
+
+   }
+
+   .navbar-brand{
+        color: var(--primary) !important;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+   }
+
+   .brand-icon img{
+        height: 40px;
+        width: auto;
+        object-fit: contain;
+   }
+
+   #navbarNav{
+        justify-content: center;
+   }
+
+   .nav-link:hover,
+   .nav.link.active{
+        color: var(--primary)!important;
+   }
+
+   .nav.link.active{
+    border-bottom: 2px solid var(--primary);
+}
+
+.btn-primary-custom{
+    background-color: var(--primary);
+    color: white;
+    border-radius: 8px;
+    padding: 12px 30px;
+    text-decoration: none;
+}
+
+.btn-outline-custom {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 8px;
+    background-color: white;
+    padding: 10px 28px;
+    transition: var(--transition);
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+ 
+.card-custom-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+ 
+.card-body {
+    padding: 1.5rem;
+}
+ 
+.card-title {
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+ 
+.card-text {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+ 
+.card-footer {
+    border: none;
+    background: transparent;
+    padding: 0 1.5rem 1.5rem;
+}
+ 
+.section-subtitle {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 3rem;
+}
+
+.footer {
+    background-color: var(--dark-footer);
+    color: white;
+    padding: 3rem 0;
+}
+ 
+.footer h5 {
+    color: white;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+ 
+.footer-link {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.5rem;
+    transition: var(--transition);
+}
+
+.footer .form-control {
+    margin-bottom: 0.5rem;
+    color: white;
+    background-color: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+ 
+.footer .btn-primary-custom {
+    width: 100%;
+    margin-top: 0.25rem;
+}
+ 
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+ 
+.footer-bottom a {
+    margin-left: 1rem;
+}
+ 
+.footer-bottom p {
+    margin: 0;
+}
+
+.bi-cart{
+    color: red;
+}

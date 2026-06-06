@@ -1,0 +1,14 @@
+.contact-form label{
+    font-weight: 600 ;
+    color: gray;
+}
+
+.contact-form .form-control{
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 12px 14px;
+}
+
+.contact-section{
+    width: 1000px;
+}

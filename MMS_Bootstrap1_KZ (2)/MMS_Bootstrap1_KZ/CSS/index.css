@@ -1,0 +1,111 @@
+/* ── RESET I OSNOVNE POSTAVKE STRANICE ────────────────────────── */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Sprečava dupli scrollbar na pregledniku */
+  background-color: #FEDCC8;
+}
+
+/* ── STABILIZIRAN PARALLAX SUSTAV ─────────────────────────────── */
+.parallax {
+  perspective: 1px; /* Pokreće stabilan 3D prostor */
+  transform-style: preserve-3d;
+  height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto; /* Jedini aktivni scrollbar na stranici */
+  position: relative;
+}
+
+.parallax__layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh; /* Svaki sloj prisilno zauzima visinu prvog ekrana */
+  transform-style: preserve-3d;
+  pointer-events: none; /* Propušta klikove miša kroz slike slojeva */
+}
+
+.parallax__layer img {
+  display: block;
+  position: absolute;
+  bottom: -2px; /* Skriva prazne bijele crte između spojeva slika */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Sprečava stiskanje i distorziju grafika */
+  object-position: bottom center; /* Drži baze slika čvrsto usidrene na dnu */
+}
+
+/* Ručne, precizne CSS dubine (TranslateZ) i kompenzacija veličine (Scale) */
+.parallax__layer__0 { transform: translateZ(-3.0px) scale(4.0); }
+.parallax__layer__1 { transform: translateZ(-2.5px) scale(3.5); }
+.parallax__layer__2 { transform: translateZ(-2.0px) scale(3.0); }
+.parallax__layer__3 { transform: translateZ(-1.5px) scale(2.5); }
+.parallax__layer__4 { transform: translateZ(-1.0px) scale(2.0); }
+.parallax__layer__5 { transform: translateZ(-0.5px) scale(1.5); }
+.parallax__layer__6 { transform: translateZ(0px) scale(1.0); }
+
+/* ── KONTROLIRANO TIJELO SADRŽAJA ────────────────────────────── */
+.main-content {
+  position: relative;
+  z-index: 10; /* Podiže kompletan sadržaj iznad pozadinskih 3D slojeva */
+  background: #2D112B; /* Poklapa se s najtamnijom, prednjom planinom (Layer 6) */
+  width: 100% !important;
+  margin-top: 100vh; /* Gura Carousel i sekcije točno ispod prvog ekrana s planinama */
+}
+
+/* ── CAROUSEL FULL-WIDTH FIX ──────────────────────────────────── */
+.carousel {
+  width: 100% !important;
+  margin: 0;
+  padding: 0;
+}
+
+.carousel-full-img {
+  width: 100% !important;
+  height: 70vh; /* Prilagodi visinu slajdera na ekranu po želji */
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-caption {
+  top: 50%;
+  transform: translateY(-50%);
+  bottom: auto;
+  right: 15%;
+  left: 15%;
+  text-align: right;
+}
+
+/* ── SEKCIJE STRANICE ─────────────────────────────────────────── */
+.about-section {
+  padding: 6rem 0;
+  color: #ffffff;
+  background: #2D112B; /* Neprozirna tamna boja skriva planine iza */
+}
+
+.about-label {
+  color: var(--primary);
+}
+
+.about-img {
+  border-radius: 8px;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.cards-section {
+  padding: 6rem 0;
+  background-color: var(--light-bg);
+  color: #333333;
+}
+
+.cards-more {
+  text-align: center;
+  margin-top: 3rem;
+}

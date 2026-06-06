@@ -1,0 +1,12 @@
+
+.onama-title{
+    color: var(--primary);
+    text-align: center;
+    padding: 50px 30px;
+}
+
+.video-title{
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
